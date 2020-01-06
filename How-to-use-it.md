@@ -37,7 +37,10 @@ You can check the shortest path between two nodes in the easiest way possible!
 After clicking the _Shortest Path_ option, You will be asked to choose two nodes. The shortest path will be presented by light blue color! 
 ### TSP
 After clicking this option, you can choose nodes. The output will be shown on the screen in the form of _a>b>c>d_ .
-Notes :
+
+
+
+Notes about algorithms:
 * When you start to use your algorithms the graph becomes Read-Only. It can be saved though.
 * Before using the algorithms, check your graph is connected. TSP and Shortest Path are applicable only if the graph is connected.
 
