@@ -22,5 +22,14 @@ This algorithm computes a relatively short route which visit each node , given a
 * It's not obligatory to return to the source node.
 
 
-
+# About the Graph_Algo class
+Graph_Algo is a class that contains a graph and several action or algorithms that can't be applied on it. Here we explained methods implemented in that class.
+1. `init` - Initialize this set of algorithms on the graph.
+2. `copy` - Performs a deep-copy of this graph.
+3. `init (from file)` - Initialize this set of algorithms from a file.
+4. `save` - Save this graph to a file.
+5. `isConnected` - Return whether the graph is connected.
+6. `shortestPathDist` - Returns the length of the shortest path between source node to destination node.
+7. `shortestPath` - Returns the the shortest path between source node to destination node - as an ordered List of nodes.
+8. `TSP` - Computes a relatively short route which visit each node , given a list of nodes in the graph.
 
